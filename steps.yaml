@@ -1,0 +1,17 @@
+check if brwoser supports geoloctaion.
+
+set options for high accuracy,  a 5 second timeout , and no caching.
+
+use watch postion to track the users location continuously.
+
+emit the latitude and longitude via a socket with "send- location". log any errors to console
+
+initialize a map centered at cordinate (0,0) with a zoom level of 16 using leaflet. add openstreetmap titles to the map
+
+create an empty object markers.
+ 
+when recieving data via the socket, extract id, latitude, and longitude, and center the map on the new soordinates.
+
+if a marker for the id exists, update its postion, otherwise, create a new marker at the given cordinates and add it to the map. when a user disconnects , remove thier marker from the map and dletele it form markers.
+
+
